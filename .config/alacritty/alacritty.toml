@@ -1,0 +1,35 @@
+# ref. https://alacritty.org/config-alacritty.html
+
+[window.padding]
+x = 8
+y = 4
+
+[font]
+size = 14.0
+
+[font.normal]
+family = "Cica"
+style = "Regular"
+
+[font.bold]
+family = "Cica"
+style = "Bold"
+
+[font.italic]
+family = "Cica"
+style = "Italic"
+
+[font.bold_italic]
+family = "Cica"
+style = "Bold Italic"
+
+# macOS Japanese Keyboard
+# debug $ alacritty --print-events
+[[keyboard.bindings]]
+key = "+"
+mods = "Shift | Super"
+action = "IncreaseFontSize"
+
+[[keyboard.bindings]]
+key = "¥"
+chars = '\'

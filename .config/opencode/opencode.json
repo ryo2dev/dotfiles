@@ -1,0 +1,14 @@
+{
+  "plugin": ["oh-my-openagent@latest"],
+  "$schema": "https://opencode.ai/config.json",
+  "permission": {
+    "bash": {
+      "*": "ask",
+      "sudo *": "deny",
+      "git push*": "deny",
+      "terraform apply*": "deny",
+      "make apply*": "deny"
+    },
+    "lsp": "allow"
+  }
+}

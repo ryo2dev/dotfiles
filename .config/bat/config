@@ -1,0 +1,7 @@
+# Only show plain style, no decorations.
+--plain
+
+# Specify  the  text-wrapping mode (*auto*, never, character).
+--wrap character
+
+#--theme="zenburn"
